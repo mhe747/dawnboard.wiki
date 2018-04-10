@@ -1,5 +1,5 @@
 
-### [Public released : 9-April-2017]
+### [Public released : 9-April-2018]
 
 ***
 ![Logo](https://github.com/mhe747/dawnboard/blob/master/TwoDawn.jpg)
@@ -54,9 +54,4 @@ all yocto ipk packages for beagleboard-x15 based on TI processor sdk from :
 * http://processors.wiki.ti.com/index.php/Processor_SDK_Linux_Example_Applications_User%27s_Guides
 * http://processors.wiki.ti.com/index.php/Linux_Core_U-Boot_User%27s_Guide
 * http://www.ti.com/tool/PROCESSOR-SDK-AM57X
-
 ------
-NFS / uEnv.txt
-
-* https://e2e.ti.com/support/embedded/linux/f/354/p/566416/2100561
-* https://e2e.ti.com/support/arm/sitara_arm/f/791/t/550398
