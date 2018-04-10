@@ -2,8 +2,9 @@
 ### [Public released : 9-April-2017]
 
 ***
+![Logo](https://github.com/mhe747/dawnboard/blob/master/TwoDawn.jpg)
 
-Welcome to the dawnboard wiki!
+### Welcome to the dawnboard wiki!
 
 * Yet another SDR project for open source embedded sytems. But this time is turn of the Beagleboard-x15 "the beast", which has been classified as top performing system in the embedded world. It is no more useful to describe it, with its powerful design, with the best current micro-processor TI-AM5728, which has surpassed public expectations. The BeagleSDR will mainly bring up above Beagleboard-x15, Xilinx XC3S500E Spartan 3E FPGA, ATmega328 8-bit AVR Microcontroller, 
 ADC TI-ADS5522 12 bits, DAC Analog Devices AD9764 14 bits TxDAC, and Linear Tech LTC6904 I2C 10kHz-68MHz programmable CMOS clock oscillator
@@ -11,32 +12,33 @@ ADC TI-ADS5522 12 bits, DAC Analog Devices AD9764 14 bits TxDAC, and Linear Tech
 ------
 ## BeagleSDR
 In some simple words, it is an add-on board ("cape") that turns your Beagleboard-x15 into wave receiver and transmitter.
+![photo_beagleSDR](https://github.com/mhe747/dawnboard/blob/master/photo/IMG_20180204_143641.jpg)
 
 ## Description
 The board should be connected to Beagleboard-x15 to extend its original functionnaly. It stems from the Tracker board with proven integrated circuits technology, but still has evolved enough to be a bit different. It turns out an open source project with my personnal hobbist involvment.
 
 ## Components
 Emission/Reception bandwith covering up to 100 Mhz spectrum.
+Low power, about 5V @ 1A.
 
-
-## Features
-100% Open Source and Open Hardware. Free to copy, to share, to improve.
+## Idea
+100% Open Source Hardware. Free to copy, to share, to improve.
 Would be great as an easy hardware and software for public domain. 
 
-## Status
+## Manufacturing status
 The files of PCB schematics of the cape are available. 
 This PCB has been fabricated in small prototype limited quantities. 
 Please email me any comments you have after reviewing the design document above.
 
-## Objectives
+## Futur objectives
 I wanted to design an add-on that provides certain features, at as low as possible cost, 
 I also wanted to provide a self-contained platform for experimentation in university labs.
+![photo_beagleSDR](https://github.com/mhe747/dawnboard/blob/master/photo/IMG_20180125_233234.jpg)
 
-## Operation
-Users can purchase just the BeagleSDR board on eBay. The power supply is provided by the Beagleboard-x15 (more or less 5V @ 1A).
+## Where to purchase
+You can purchase it just on eBay by typing keyword "beagleboard x15".
 
-
-
+------
 all yocto ipk packages for beagleboard-x15 based on TI processor sdk from : 
 * https://groups.google.com/forum/#!topic/beagleboard-x15/B3D5qa0PNTM 
 * http://processors.wiki.ti.com/index.php/Processor_SDK_Building_The_SDK 
