@@ -15,7 +15,7 @@ In some simple words, it is an add-on board ("cape") that turns your Beagleboard
 ![photo_beagleSDR](https://github.com/mhe747/dawnboard/blob/master/photo/IMG_20180204_143641.jpg)
 
 ## Description
-The board should be connected to Beagleboard-x15 to extend its original functionnaly. It stems from the Tracker board with proven integrated circuits technology, but still has evolved enough to be a bit different. It turns out an open source project with my personnal hobbist involvment.
+This board should be connected to Beagleboard-x15 to extend its original functionnalities. It stems from the old Tracker board with proven integrated circuits technology, but still has evolved enough to be a bit different. It turns out an open source project with my personnal hobbist involvment.
 
 ## Components
 Emission/Reception bandwith covering up to 100 Mhz spectrum.
@@ -23,7 +23,7 @@ Low power, about 5V @ 1A.
 
 ## Idea
 100% Open Source Hardware. Free to copy, to share, to improve.
-Would be great as an easy hardware and software for public domain. 
+Would be great as an easy hardware and software for public domain. Nice design, easy for beginners.
 
 ## Manufacturing status
 The files of PCB schematics of the cape are available. 
