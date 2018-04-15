@@ -42,13 +42,15 @@ The files of PCB schematics of the cape are available.
 This PCB has been fabricated in small prototype limited quantities. 
 Please email me any comments you have after reviewing the design document above.
 
+## Where to purchase
+You can purchase it just on eBay by typing keyword "beagleboard x15".
+
 ## Futur objectives
 I wanted to design an add-on that provides certain features, at as low as possible cost, 
 I also wanted to provide a self-contained platform for experimentation in university labs.
 ![photo_beagleSDR](https://github.com/mhe747/dawnboard/blob/master/photo/IMG_20180125_233234.jpg)
+![photo_beagleSDR](https://github.com/mhe747/dawnboard/blob/master/photo/IMG_20180415_215942.jpg)
 
-## Where to purchase
-You can purchase it just on eBay by typing keyword "beagleboard x15".
 
 ------
 all yocto ipk packages for beagleboard-x15 based on TI processor sdk from : 
