@@ -19,22 +19,24 @@ This board should be connected to Beagleboard-x15 to extend its original functio
 
 ## Components
 Extension board including ADC/DAC/FPGA/AVR/SDRAM for Beagleboard X15, schematics free online.
-It uses only Beagleboard X15 port P17 and measures 77 x 82mm.
+It uses only Beagleboard X15 port P17 and measures 77 x 82 mm.
 
-	Xilinx XC3S500E Spartan 3E FPGA up to 250 Mhz
-	Micron M25P40 4Mb SPI Flash configuration memory
-	256Mb Synchronous High-Speed CMOS DRAM MT48LC16M16A2P-7E, 16Mb x 16Bit x 4 Banks
-	ATmega328 8-bit AVR Microcontroller @ 8 Mhz
-	ADC TI-ADS5522 12 bits / 80 Mhz with SMA conn. input
-	DAC Analog Devices AD9764 TxDAC 14 bits / 125 Mhz with SMA conn. output
+	Xilinx XC3S500E Spartan 3E FPGA up to 250 Mhz.
+	Micron M25P40 4Mb SPI Flash configuration memory.
+	256Mb Synchronous High-Speed CMOS DRAM MT48LC16M16A2P-7E, 16Mb x 16Bit x 4 Banks.
+	ATmega328 8-bit AVR Microcontroller @ 8 Mhz.
+	ADC TI-ADS5522 12 bits / 80 Mhz with SMA conn. input.
+	DAC Analog Devices AD9764 TxDAC 14 bits / 125 Mhz with SMA conn. output.
 	50 MHz crystal oscillator and 125 Mhz crystal oscillator
-	Linear Tech LTC6904 I2C 10kHz-68MHz programmable CMOS clock
-	3.3V I2C port for off-board serial expansion.
-	JTAG port for FPGA development and debugging
-	Diagnostic LEDs (2 Leds / AVR. and 3 Leds / FPGA)
+	Linear Tech LTC6904 I2C 10kHz-68MHz programmable CMOS clock.
+	3.3V I2C port for off-board expansion.
+	UART port / AVR and UART port / FPGA.
+        ISP/ICSP port for AVR Arduino development and debugging.
+	Xilinx JTAG port for FPGA development and debugging.
+	5 Diagnostic LEDs (2 Leds / AVR. and 3 Leds / FPGA).
 
 Transmission(TX) / Reception(RX) bandwith covering up large spectrum.
-Low power - less than 5V @ 0.8A
+Low power ~ less than 5V @ 0.8A
 
 ## Idea
 100% Open Source Hardware. Free to copy, to share, to improve.
