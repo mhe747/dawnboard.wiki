@@ -18,6 +18,9 @@ In some simple words, it is an add-on board ("cape") that turns your Beagleboard
 This board should be connected to Beagleboard-x15 to extend its original functionnalities. It stems from the old Tracker board with proven integrated circuits technology, but still has evolved enough to be a bit different. It turns out an open source project with my personnal hobbist involvment.
 
 ## Components
+Extension board including ADC/DAC/FPGA/AVR/SDRAM for Beagleboard X15, schematics free online.
+It uses only Beagleboard X15 port P17 and measure 77 x 82mm.
+
 	Xilinx XC3S500E Spartan 3E FPGA
 	Micron M25P40 4Mb SPI Flash configuration memory
 	256Mb Synchronous High-Speed CMOS DRAM MT48LC16M16A2P-7E, 16Mb x 16Bit x 4 Banks
@@ -60,12 +63,12 @@ all yocto ipk packages for beagleboard-x15 based on TI processor sdk from :
 * http://processors.wiki.ti.com/index.php/Processor_SDK_Linux_Filesystem
 * http://processors.wiki.ti.com/index.php/Processor_SDK_Linux_Directory_Structure
 * http://processors.wiki.ti.com/index.php/Processor_SDK_Linux_create_SD_card_script
+* http://processors.wiki.ti.com/index.php/Processor_SDK_Linux_Example_Applications_User%27s_Guides
 * http://processors.wiki.ti.com/index.php/Processor_SDK_RTOS_Directory_Structure
 * http://processors.wiki.ti.com/index.php/Processor_SDK_RTOS_Image_Processing_Demo
 * http://processors.wiki.ti.com/index.php/Processor_SDK_RTOS_create_SD_card_script
 * http://processors.wiki.ti.com/index.php/Processor_SDK_RTOS_FAQ
 * http://processors.wiki.ti.com/index.php/Processor_SDK_RTOS_Install_In_Custom_Path
-* http://processors.wiki.ti.com/index.php/Processor_SDK_Linux_Example_Applications_User%27s_Guides
 * http://processors.wiki.ti.com/index.php/Linux_Core_U-Boot_User%27s_Guide
 * http://www.ti.com/tool/PROCESSOR-SDK-AM57X
 ------
