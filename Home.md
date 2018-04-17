@@ -31,7 +31,7 @@ It uses only Beagleboard X15 port P17 and measures 77 x 82 mm.
 	Linear Tech LTC6904 I2C 10kHz-68MHz programmable CMOS clock.
 	3.3V I2C port for off-board expansion.
 	UART port / AVR and UART port / FPGA.
-        ISP/ICSP port for AVR Arduino development and debugging.
+	ISP/ICSP port for AVR Arduino development and debugging.
 	Xilinx JTAG port for FPGA development and debugging.
 	5 Diagnostic LEDs (2 Leds / AVR. and 3 Leds / FPGA).
 
@@ -43,21 +43,19 @@ Low power ~ less than 5V @ 0.8A
 Would be great as an easy hardware and software for public domain. Nice design, easy for beginners.
 
 ## Manufacturing status
-The files of PCB schematics of the cape are available. 
-This PCB has been fabricated in small prototype limited quantities. 
-Please email me any comments you have after reviewing the design document above.
+This PCB has been assembled in prototype. 
 
 ## Where to purchase
 You can purchase it just on eBay by typing keyword "beagleboard x15".
 
 ## Futur objectives
-I wanted to design an add-on that provides certain features, at as low as possible cost, 
+I want to design an add-on that provides certain features, at as low as possible cost, 
 I also wanted to provide a self-contained platform for experimentation in university labs.
 ![photo_beagleSDR](https://github.com/mhe747/dawnboard/blob/master/photo/IMG_20180125_233234.jpg)
 ![photo_beagleSDR](https://github.com/mhe747/dawnboard/blob/master/photo/IMG_20180415_215942.jpg)
 
-
 ------
+
 all yocto ipk packages for beagleboard-x15 based on TI processor sdk from : 
 * https://groups.google.com/forum/#!topic/beagleboard-x15/B3D5qa0PNTM 
 * http://processors.wiki.ti.com/index.php/Processor_SDK_Building_The_SDK 
