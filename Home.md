@@ -54,6 +54,7 @@ I also wanted to provide a self-contained platform for experimentation in univer
 ![photo_beagleSDR](https://github.com/mhe747/dawnboard/blob/master/photo/IMG_20180125_233234.jpg)
 ![photo_beagleSDR](https://github.com/mhe747/dawnboard/blob/master/photo/IMG_20180415_215942.jpg)
 
+* **https://hackaday.io/project/146303-beaglesdr**
 ------
 
 all yocto ipk packages for beagleboard-x15 based on TI processor sdk from : 
