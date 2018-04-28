@@ -12,7 +12,8 @@ ADC TI-ADS5522 12 bits, DAC Analog Devices AD9764 14 bits TxDAC, and Linear Tech
 ------
 ## BeagleSDR
 In some simple words, it is an add-on board ("cape") that turns your Beagleboard-x15 into wave receiver and transmitter.
-![photo_beagleSDR](https://github.com/mhe747/dawnboard/blob/master/photo/IMG_20180204_143641.jpg)
+![photo_beagleSDR](https://github.com/mhe747/dawnboard/blob/master/photo/BeagleSDR_bottom.png)
+![photo_beagleSDR](https://github.com/mhe747/dawnboard/blob/master/photo/BeagleSDR_top.png)
 
 ## Description
 This board should be connected to Beagleboard-x15 to extend its original functionnalities. It stems from the old Tracker board with proven integrated circuits technology, but still has evolved enough to be a bit different. It turns out an open source project with my personnal hobbist involvment.
