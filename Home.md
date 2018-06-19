@@ -4,6 +4,8 @@
 ***
 ![Logo](https://github.com/mhe747/dawnboard/blob/master/TwoDawn.jpg)
 
+* **https://hackaday.io/project/146303-beaglesdr**
+
 ### Welcome to the dawnboard wiki!
 
 * Yet another SDR project for open source embedded sytems. But this time is turn of the Beagleboard-x15 "the beast", which has been classified as top performing system in the embedded world. It is no more useful to describe it, with its powerful design, with the best current micro-processor TI-AM5728, which has surpassed public expectations. The BeagleSDR will mainly bring up above Beagleboard-x15, Xilinx XC3S500E Spartan 3E FPGA, ATmega328 8-bit AVR Microcontroller, 
@@ -55,7 +57,10 @@ I also wanted to provide a self-contained platform for experimentation in univer
 ![photo_beagleSDR](https://github.com/mhe747/dawnboard/blob/master/photo/IMG_20180125_233234.jpg)
 ![photo_beagleSDR](https://github.com/mhe747/dawnboard/blob/master/photo/IMG_20180415_215942.jpg)
 
-* **https://hackaday.io/project/146303-beaglesdr**
+I'm so sorry to tell you if you own the first revision "2017/12/26", to solder one wire between FPGA (pin 71 and pin 45) pins in order to have usage of the McSPI3 from Beagleboard-X15. The link should be established here in order to use with Gnuradio plugin gr-spi.
+
+![fix_beagleSDR](https://github.com/mhe747/dawnboard/blob/master/photo/erratum.png)
+
 ------
 
 all yocto ipk packages for beagleboard-x15 based on TI processor sdk from : 
