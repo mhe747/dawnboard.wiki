@@ -39,7 +39,7 @@ It uses only Beagleboard X15 port P17 and measures 77 x 82 mm.
 	5 Diagnostic LEDs (2 Leds / AVR. and 3 Leds / FPGA).
 
 Transmission(TX) / Reception(RX) bandwith covering up large spectrum.
-Low power ~ less than 5V @ 0.8A
+Low power ~ 5V @ 0.8A
 
 ## Idea
 100% Open Source Hardware. Free to copy, to share, to improve.
@@ -57,7 +57,7 @@ I also wanted to provide a self-contained platform for experimentation in univer
 ![photo_beagleSDR](https://github.com/mhe747/dawnboard/blob/master/photo/IMG_20180125_233234.jpg)
 ![photo_beagleSDR](https://github.com/mhe747/dawnboard/blob/master/photo/IMG_20180415_215942.jpg)
 
-I'm so sorry to tell you if you own the first revision "2017/12/26", to solder one wire between FPGA (pin 71 and pin 45) pins in order to have usage of the McSPI3 from Beagleboard-X15. The link should be established here in order to use with Gnuradio plugin gr-spi.
+I'm so sorry to tell you if you own the first revision "2017/12/26", to solder one wire between FPGA (pin 71 and pin 45) pins in order to have usage of the McSPI3 from Beagleboard-X15. You should have both McSPI3 and McSPI4 working in full duplex SDR project. The SPI link should be established here between Beagleboard-X15 and BeagleSDR in order to use with Gnuradio plugin gr-spi.
 
 ![fix_beagleSDR](https://github.com/mhe747/dawnboard/blob/master/photo/erratum.png)
 
