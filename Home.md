@@ -2,7 +2,7 @@
 ### [Public released : 9-April-2018]
 
 ***
-![Logo](https://github.com/mhe747/dawnboard/blob/master/TwoDawn.jpg)
+![Logo](https://github.com/mhe747/dawnboard/blob/master/TwoDawn2.jpg)
 
 * **https://hackaday.io/project/146303-beaglesdr**
 
